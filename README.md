@@ -9,7 +9,7 @@ Supports VLESS (including Reality), VMess, Trojan, Shadowsocks and JSON subscrip
 On macOS, install [Homebrew](https://brew.sh) first.
 
 ```bash
-git clone https://github.com/<your-username>/CLI-proxy.git
+git clone https://github.com/mdsssa/CLI-proxy.git
 cd CLI-proxy
 ./install.sh
 ```
